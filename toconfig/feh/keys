@@ -1,0 +1,9 @@
+# zooming
+zoom_in  C-Up plus
+zoom_out C-Down equal
+zoom_default d
+zoom_fit s
+
+# Same for image navigation ...
+next_img j Right space
+prev_img k Left BackSpace

@@ -1,0 +1,1 @@
+/home/lm/custom_files/tohome/./.tmux
